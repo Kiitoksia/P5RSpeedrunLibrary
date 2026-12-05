@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <!-- What Persona5CSR and Palace% share: the game's module and hooks, flow command hooks and calls, the running
+         script's context, and text drawn with the game's own text API. Each mod references this project; the DLL
+         ships in each mod's folder (Reloaded-II loads each mod's copy on its own). -->
+    <PropertyGroup>
+        <TargetFramework>net8.0-windows</TargetFramework>
+        <LangVersion>12.0</LangVersion>
+        <Nullable>enable</Nullable>
+        <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <AssemblyName>Persona5Shared</AssemblyName>
+        <RootNamespace>Persona5Shared</RootNamespace>
+        <Version>0.1.0</Version>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Reloaded.Memory.Sigscan" Version="3.1.9" />
+        <PackageReference Include="Reloaded.SharedLib.Hooks" Version="1.9.0" />
+    </ItemGroup>
+
+</Project>
