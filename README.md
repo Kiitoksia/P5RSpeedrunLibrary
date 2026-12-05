@@ -1,4 +1,4 @@
-# Persona5Shared
+# P5RSpeedrunLibrary
 
 Helpers shared by the Persona 5 Royal (PC) mods Persona5CSR and Palace%:
 
@@ -8,5 +8,5 @@ Helpers shared by the Persona 5 Royal (PC) mods Persona5CSR and Palace%:
 - `Script`: the running script's context and arguments.
 - `GameText`: text drawn with the game's own text API.
 
-Each mod references `Persona5Shared/Persona5Shared.csproj` from a checkout beside its own
-(`C:\Projects\Persona5Shared` next to `C:\Projects\Persona5CSR`).
+Each mod references `P5RSpeedrunLibrary/P5RSpeedrunLibrary.csproj` from a checkout beside its own
+(`C:\Projects\P5RSpeedrunLibrary` next to `C:\Projects\Persona5CSR`).

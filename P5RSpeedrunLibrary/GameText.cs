@@ -2,7 +2,7 @@ using System.Runtime.InteropServices;
 using System.Text;
 using Reloaded.Hooks.Definitions.X86;
 
-namespace Persona5Shared;
+namespace P5RSpeedrunLibrary;
 
 /// <summary>
 /// Draws text on screen with the game's own text API, for the mod's own labels (the title screen

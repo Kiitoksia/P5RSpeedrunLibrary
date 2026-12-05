@@ -1,6 +1,6 @@
 using System.Text;
 
-namespace Persona5Shared;
+namespace P5RSpeedrunLibrary;
 
 /// <summary>
 /// Finds flow command handlers by name in the game's command table, at runtime.

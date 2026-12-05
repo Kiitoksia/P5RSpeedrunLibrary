@@ -1,6 +1,6 @@
 using Reloaded.Hooks.Definitions.X86;
 
-namespace Persona5Shared;
+namespace P5RSpeedrunLibrary;
 
 /// <summary>
 /// The running flow script: its context (FlowCommandData) and the arguments of the command being run.

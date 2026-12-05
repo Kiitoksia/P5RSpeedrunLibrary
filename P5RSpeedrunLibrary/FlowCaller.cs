@@ -1,7 +1,7 @@
 using System.Runtime.InteropServices;
 using Reloaded.Hooks.Definitions.X86;
 
-namespace Persona5Shared;
+namespace P5RSpeedrunLibrary;
 
 /// <summary>
 /// Calls flow command handlers (BIT_ON, BIT_OFF, SET_COUNT) with our own int arguments, so state changes go through

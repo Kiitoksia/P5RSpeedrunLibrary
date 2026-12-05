@@ -1,7 +1,7 @@
 using Reloaded.Hooks.Definitions;
 using Reloaded.Hooks.Definitions.X86;
 
-namespace Persona5Shared;
+namespace P5RSpeedrunLibrary;
 
 /// <summary>A part's handler for a flow command: do something before and/or after <see cref="FlowCall.Next"/>, or
 /// return without calling it to not run the command (1 = done, 0 = call me again next frame).</summary>

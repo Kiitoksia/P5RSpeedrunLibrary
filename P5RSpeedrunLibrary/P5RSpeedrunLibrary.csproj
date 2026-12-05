@@ -9,8 +9,8 @@
         <Nullable>enable</Nullable>
         <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
         <ImplicitUsings>enable</ImplicitUsings>
-        <AssemblyName>Persona5Shared</AssemblyName>
-        <RootNamespace>Persona5Shared</RootNamespace>
+        <AssemblyName>P5RSpeedrunLibrary</AssemblyName>
+        <RootNamespace>P5RSpeedrunLibrary</RootNamespace>
         <Version>0.1.0</Version>
     </PropertyGroup>
 

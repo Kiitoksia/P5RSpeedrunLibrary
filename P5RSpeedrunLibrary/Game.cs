@@ -3,7 +3,7 @@ using Reloaded.Hooks.Definitions.X86;
 using Reloaded.Memory.Sigscan;
 using IReloadedHooks = Reloaded.Hooks.ReloadedII.Interfaces.IReloadedHooks;
 
-namespace Persona5Shared;
+namespace P5RSpeedrunLibrary;
 
 /// <summary>
 /// What every part of the mod shares: the hooks library, the log, and finding code in the game's module.
